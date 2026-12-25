@@ -1,0 +1,24 @@
+{
+  "name": "The Girls — Tuition",
+  "short_name": "The Girls",
+  "description": "Tuition management for teachers and parents — attendance, homework, fees and more.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDB7DC",
+  "theme_color": "#FDB7DC",
+  "lang": "en",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Mark attendance", "url": "/teacher/attendance" },
+    { "name": "My children", "url": "/parent" }
+  ]
+}
